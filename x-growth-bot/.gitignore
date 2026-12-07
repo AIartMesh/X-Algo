@@ -1,0 +1,13 @@
+# Environment secrets (blocks .env at root or inside x-growth-bot/)
+.env
+.env.*
+!.env.example
+
+# SQLite database, CSV exports, and temp backups
+data/
+*.db
+*.sqlite3
+
+# Python cache files
+__pycache__/
+*.pyc
